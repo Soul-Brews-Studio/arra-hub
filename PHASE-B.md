@@ -1,5 +1,7 @@
 # PHASE-B: take the hub door out of core (issue #3140, door only)
 
+**Status (2026-12-08): done in core on branch `feat/split-hub-3140`.** B1, B2 and B3 landed in core `delta` (`src/arra/door-listeners.ts`, `rawBody`); D1 events, D2 deleted in core (`redeemInvite`, `authenticateNode`, `HubAuthError`), D3 to D5 unchanged. Everything below is the plan as written before the move.
+
 Phase A is this repo: the plugin answers like core's nine door routes (`tests/wire.test.ts`: 127 rows of one story on arra's real app, compared with `tests/golden/door.json`, which `scripts/record-golden.test.ts` recorded from core's own door at `43983c53`). Core is untouched. Line numbers below are core at `43983c53` (branch `delta`). Scope decided by the lead: the door only. `/api/arra/*` (24 owner routes, the `arra` CLI, `oracle_hub`, `oracle_vault`), `src/arra/net.ts`, `space.ts`, `state.ts`, `hub.ts` (owner half), the Studio Hub page and the `hub` catalog entry STAY in core.
 
 ## 0. Measured in phase A (evidence in the named test)

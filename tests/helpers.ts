@@ -12,10 +12,10 @@ export const CORE = process.env.ARRA_CORE ?? join(root, '..', 'arra-oracle-v3');
 /** A core that can host the door's tests: the app, the owner side in src/arra and its dependencies. It need not have the door itself (src/routes/hub): after the removal it does not, and the tests still run. */
 export const hasCore = ['src/server.ts', 'src/arra/net.ts', 'src/arra/hub.ts', 'src/arra/vault.ts', 'node_modules'].every((f) => existsSync(join(CORE, f)));
 
-/** What `ctx.host` is on arra's SDK 0.2.0 as far as the door looks: a version, a read-only db and an event bus. */
+/** What `ctx.host` is on arra's SDK 0.2.3 as far as the door looks: a version, a read-only db and an event bus. */
 export function makeHost(db: unknown = { all: () => [], get: () => null }) {
   const emitted: Array<{ topic: string; payload: unknown }> = [];
-  const host = { sdk: { version: '0.2.0' }, db, events: { emit: async (topic: string, payload?: unknown) => { emitted.push({ topic, payload }); return 1; } } };
+  const host = { sdk: { version: '0.2.3' }, db, events: { emit: async (topic: string, payload?: unknown) => { emitted.push({ topic, payload }); return 1; } } };
   return { host, emitted };
 }
 
@@ -33,11 +33,13 @@ export async function call(method: string, path: string, init: RequestInit & { i
   // What Elysia does before the handler: JSON, text and form bodies are read (and so consumed); anything else is left on the request.
   const ct = request.headers.get('content-type') ?? '';
   let body: unknown;
-  if (method !== 'GET' && /json|text\/plain|x-www-form-urlencoded/.test(ct)) {
+  let rawBody: Uint8Array | undefined;
+  if (route.rawBody) rawBody = new Uint8Array(await request.arrayBuffer());     // rawBody: true: arra reads nothing first and hands over the bytes
+  else if (method !== 'GET' && /json|text\/plain|x-www-form-urlencoded/.test(ct)) {
     const text = await request.text();
     body = !text ? undefined : ct.includes('json') ? JSON.parse(text) : ct.includes('x-www') ? Object.fromEntries(new URLSearchParams(text)) : text;
   }
-  const ctx: Ctx = { request, params, query: query ?? Object.fromEntries(url.searchParams), body, host: ('host' in init ? host : makeHost().host) as never };
+  const ctx: Ctx = { request, params, query: query ?? Object.fromEntries(url.searchParams), body, ...(rawBody && { rawBody }), host: ('host' in init ? host : makeHost().host) as never };
   return (plugin as any)[route.handler]({ source: 'api', plugin: manifest.name, ...ctx }) as Promise<Response> | Response;
 }
 

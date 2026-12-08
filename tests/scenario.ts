@@ -82,6 +82,7 @@ export async function play(w: World): Promise<Row[]> {
   for (const [name, body] of [['empty text', '{"text":""}'], ['no text', '{}'], ['text number', '{"text":5}'], ['concepts not strings', '{"text":"a","concepts":[1]}'], ['title number', '{"text":"a","title":3}'], ['no body', undefined]] as const) {
     await go(`share 422: ${name}`, 'POST', `${door}/share`, { ...auth(J), body });
   }
+  await w.settle();   // core's listener indexes a shared note after its 300 ms debounce; the story does not wait on a clock
   await go('vault after share', 'GET', `${door}/vault`, auth());
 
   // 5. search and read: shared rows only

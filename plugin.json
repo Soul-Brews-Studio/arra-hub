@@ -1,7 +1,7 @@
 {
   "name": "hub",
   "version": "0.1.0",
-  "sdk": "^0.2.0",
+  "sdk": "^0.2.3",
   "host": { "needs": ["db", "events"] },
   "description": "The hub door: the /api/federation/* routes other arra nodes call to join a hub, share notes, sync its vault, search it and move vector snapshots. Private addresses (tailnet, LAN) and node tokens only.",
   "entry": "./index.ts",
@@ -15,6 +15,6 @@
     { "path": "/api/federation/doc/:id", "methods": ["GET"], "handler": "doc" },
     { "path": "/api/federation/snapshots", "methods": ["GET"], "handler": "snapshots" },
     { "path": "/api/federation/snapshots/:file", "methods": ["GET"], "handler": "snapshotGet" },
-    { "path": "/api/federation/snapshots/:file", "methods": ["PUT"], "handler": "snapshotPut", "timeoutMs": 120000 }
+    { "path": "/api/federation/snapshots/:file", "methods": ["PUT"], "handler": "snapshotPut", "timeoutMs": 120000, "rawBody": true }
   ]
 }

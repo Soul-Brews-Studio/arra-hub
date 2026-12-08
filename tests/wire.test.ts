@@ -16,11 +16,9 @@ afterAll(() => w?.cleanup());
 
 /** Answers that differ from core on purpose, with the reason. `sameAs` = the answer of an earlier row of the story. Everything else must be equal. */
 const DELIBERATE: Record<string, { status: number; sameAs?: string; why: string }> = {
+  'doc: no id': { status: 404, why: 'no route matches /doc/ with no id; core\'s last-resort 404 now names the moved feature (src/catalog/moved.ts: a hint under a moved prefix, even with the plugin installed). Still a 404' },
+  'versioned path /api/v1/federation/hub': { status: 404, why: 'app.handle gets the /api/v1 path before the fetch chain rewrites it, so no route matches in core or plugin; same last-resort hint as above. Over a real socket /api/v1/federation/hub is 200: tests/serve.test.ts' },
   'public: join bad body': { status: 403, why: 'core validates the body before it checks the address (422); the plugin checks the address first, so a public caller learns nothing about the body schema' },
-  'snapshot put text/plain': { status: 415, why: 'a plugin route cannot say parse: none; arra reads a text body as text and the bytes are gone, so the plugin refuses it instead of storing damage' },
-  'snapshot get after put text/plain': { status: 200, sameAs: 'snapshot get after put application/octet-stream', why: 'the refused upload wrote nothing' },
-  'snapshot put application/json': { status: 400, why: 'arra parses a JSON body before the plugin runs; binary bytes are not JSON' },
-  'snapshot get after put application/json': { status: 200, sameAs: 'snapshot get after put application/octet-stream', why: 'the refused upload wrote nothing' },
 };
 /** The loader, not the plugin, answers 405 (it also lists HEAD for a GET and adds a charset). */
 const method405 = (text: string) => text.replace(/"HEAD",?/g, '').replace(/,\]/g, ']');

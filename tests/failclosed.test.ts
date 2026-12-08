@@ -82,7 +82,7 @@ describe.skipIf(!hasCore)('the door stays shut when the plugin cannot run', () =
     const w = await variant({ 'plugin.json': pj((m) => { m.host = { needs: [] }; }) });
     const priv = await sweep(w, '100.64.0.7');
     shut(priv, [503]);
-    expect(priv[0][2]).toContain('hub door needs arra plugin SDK 0.2.0 or newer');
+    expect(priv[0][2]).toContain('hub door needs arra plugin SDK 0.2.3 or newer');
     shut(await sweep(w, '8.8.8.8'), [403]);
   });
 

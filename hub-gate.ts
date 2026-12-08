@@ -1,6 +1,6 @@
 // The door's gate, one place: what every handler passes before it does anything. Order, as in core:
 //   1. the peer address is tailnet / LAN / loopback, else 403 and a knock (core: routes/hub/index.ts onBeforeHandle)
-//   2. the host can run the door (SDK 0.2.0 or newer, with host.db and host.events), else 503: never an answer from nothing
+//   2. the host can run the door (SDK 0.2.3 or newer: rawBody, and host.db and host.events), else 503: never an answer from nothing
 //   3. for the routes that need it, a live node token (core: routes/hub/model.ts nodeOr401)
 // The address check comes first on purpose: a caller outside the private ranges learns nothing, not even the SDK we run on.
 import { bearerToken, isPrivateRequest, peerIp } from './hub-net.ts';
@@ -10,11 +10,11 @@ import { denied, reply, serverError } from './hub-reply.ts';
 import type { Db } from './hub-shared.ts';
 import type { HubNode } from './hub-state.ts';
 
-export const MIN_SDK = '0.2.0';
+export const MIN_SDK = '0.2.3';
 export const OUTSIDE = 'hub door is open to tailnet and LAN addresses only';
 
 export interface Host extends Announcer { sdk?: { version?: string }; db?: Db }
-export interface Ctx { request: Request; params?: Record<string, string>; query?: Record<string, string>; body?: unknown; host?: Host }
+export interface Ctx { request: Request; params?: Record<string, string>; query?: Record<string, string>; body?: unknown; rawBody?: Uint8Array; host?: Host }
 
 /** True when `ctx.host` is an SDK of at least MIN_SDK that carries what the door reads and announces with. */
 export function hostIsReady(host: Host | undefined): host is Host & { db: Db } {

@@ -101,27 +101,30 @@ describe('the knock log', () => {
   });
 });
 
-describe.skipIf(!hasCore)('the same state and the same rules as core\'s src/arra/hub.ts', () => {
+describe.skipIf(!hasCore)('the same state as core\'s src/arra/hub.ts (the owner side: createInvite, listNodes, revokeNode; the door side left core at #3140)', () => {
   test('hub-tokens.ts is core\'s tokens.ts, byte for byte', () => {
     expect(readFileSync(join(root, 'hub-tokens.ts'), 'utf8')).toBe(readFileSync(join(CORE, 'src/arra/tokens.ts'), 'utf8'));
   });
-  test('core makes the invite, the plugin redeems it, core accepts the token, core revokes it, the plugin refuses it', async () => {
+  test('core makes the invite, the plugin redeems it and accepts the token, core lists and revokes the node, the plugin refuses it', async () => {
     const core = await import(join(CORE, 'src/arra/hub.ts'));
     const made = core.createInvite({ grant: '7d', label: 'node-a' });
     const joined = redeemInvite({ code: made.code.toLowerCase() }, '100.64.0.5');
     expect(joined.hub).toBe(core.hubName());
-    expect(core.authenticateNode(joined.token, '100.64.0.5').id).toBe(joined.nodeId);
+    expect(authenticateNode(joined.token, '100.64.0.5').id).toBe(joined.nodeId);
     expect(authenticateNode(joined.token, '100.64.0.5').calls).toBe(2);
+    expect(readHubState().nodes.find((n) => n.id === joined.nodeId)).toMatchObject({ status: 'active', calls: 2, lastIp: '100.64.0.5' });   // what core's listNodes reads
     expect(JSON.stringify(listNodes(new Date('2026-12-08T00:00:00Z')))).toBe(JSON.stringify(core.listNodes(new Date('2026-12-08T00:00:00Z'))));
     core.revokeNode(joined.nodeId, { why: 'test' });
     expect(status(() => authenticateNode(joined.token, null))).toBe(403);
-    expect(() => core.authenticateNode(joined.token, null)).toThrow(`node ${joined.nodeId} was revoked`);
+    expect(() => authenticateNode(joined.token, null)).toThrow(`node ${joined.nodeId} was revoked`);
+    expect(readHubState().nodes.find((n) => n.id === joined.nodeId)).toMatchObject({ status: 'revoked', revokeReason: 'test' });
   });
-  test('the same code redeemed by core and by the plugin: one wins, the other is "already used"', async () => {
+  test('a code the plugin redeemed is "used" in core\'s listInvites, and redeeming it again is "already used"', async () => {
     const core = await import(join(CORE, 'src/arra/hub.ts'));
     const made = core.createInvite({ label: 'x' });
-    redeemInvite({ code: made.code }, null);
-    expect(() => core.redeemInvite({ code: made.code }, null)).toThrow('invite code already used');
+    const joined = redeemInvite({ code: made.code }, null);
+    expect(core.listInvites().find((i: any) => i.label === 'x')).toMatchObject({ state: 'used', usedBy: joined.nodeId });
+    expect(() => redeemInvite({ code: made.code }, null)).toThrow('invite code already used');
     writeFileSync(join(dir.data, 'noise.txt'), 'x');
   });
   test('the knock log counts what core\'s door-log counts', async () => {

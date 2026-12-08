@@ -60,7 +60,7 @@ describe('a private address', () => {
 
   test('the host is checked before the token: a host that cannot run the door is 503, and no call is counted', async () => {
     const before = stateBytes();
-    for (const host of [{}, { sdk: { version: '0.1.9' } }, { sdk: { version: '0.2.0' } }, { sdk: { version: '0.2.0' }, db: { all() {}, get() {} } }, { sdk: { version: 'x' }, db: { all() {}, get() {} }, events: { emit() {} } }]) {
+    for (const host of [{}, { sdk: { version: '0.1.9' } }, { sdk: { version: '0.2.2' } }, { sdk: { version: '0.2.3' } }, { sdk: { version: '0.2.3' }, db: { all() {}, get() {} } }, { sdk: { version: 'x' }, db: { all() {}, get() {} }, events: { emit() {} } }]) {
       const res = await call('GET', '/api/federation/vault', { ...auth(), ip: '100.64.0.7', host });
       expect([JSON.stringify(host), res.status]).toEqual([JSON.stringify(host), 503]);
     }

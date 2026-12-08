@@ -43,20 +43,16 @@ describe('isPrivateRequest and peerIp', () => {
   });
 });
 
-describe.skipIf(!hasCore)('the same answers as core\'s src/arra/net.ts and guard.ts', () => {
+describe.skipIf(!hasCore)('the same answers as core\'s src/arra/net.ts (guard.ts lost isPrivateRequest and bearerToken at #3140: tests/golden/door.json holds what they decided)', () => {
   test('every address in the tables', async () => {
-    const [net, guard] = await Promise.all([import(join(CORE, 'src/arra/net.ts')), import(join(CORE, 'src/routes/arra/guard.ts'))]);
+    const net = await import(join(CORE, 'src/arra/net.ts'));
     for (const ip of [...PRIVATE, ...PUBLIC, null]) {
       expect([ip, isPrivateIp(ip)]).toEqual([ip, net.isPrivateIp(ip)]);
       expect([ip, isLoopback(ip)]).toEqual([ip, net.isLoopback(ip)]);
       const r = new Request('http://local/x'); if (ip !== null) r.headers.set(net.PEER_IP_HEADER, ip);
-      expect([ip, isPrivateRequest(r)]).toEqual([ip, guard.isPrivateRequest(r)]);
+      expect([ip, isPrivateRequest(r)]).toEqual([ip, ((p) => p === null || net.isPrivateIp(p))(net.peerIp(r))]);   // core's old guard.ts rule: no address counts as local
       expect([ip, peerIp(r)]).toEqual([ip, net.peerIp(r)]);
     }
     expect(PEER_IP_HEADER).toBe(net.PEER_IP_HEADER);
-    for (const v of ['Bearer abc', 'bearer  x y', 'Bearer', 'Basic z', '', 'Bearer  ']) {
-      const r = new Request('http://local/x', { headers: { authorization: v } });
-      expect([v, bearerToken(r)]).toEqual([v, guard.bearerToken(r)]);
-    }
   });
 });

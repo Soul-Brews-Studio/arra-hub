@@ -1,9 +1,9 @@
 // The three snapshot routes called directly: names, the listing, the raw bytes in and out, the body limit, other content types.
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { redeemInvite } from '../hub-auth.ts';
-import { maxBodyBytes, SNAPSHOT_FILE } from '../hub-snapshots.ts';
+import { SNAPSHOT_FILE } from '../hub-snapshots.ts';
 import { readHubState, writeHubState } from '../hub-state.ts';
 import { hashInviteCode } from '../hub-tokens.ts';
 import { call } from './helpers.ts';
@@ -43,7 +43,7 @@ describe('names', () => {
 });
 
 describe('a name that got past the URL (a decoded ../ in the param)', () => {
-  const host = { sdk: { version: '0.2.0' }, db: { all: () => [], get: () => null }, events: { emit: async () => 0 } };
+  const host = { sdk: { version: '0.2.3' }, db: { all: () => [], get: () => null }, events: { emit: async () => 0 } };
   test('GET never serves a file outside the snapshot folder, even one that exists; PUT never writes one', async () => {
     const { snapshotGet, snapshotPut } = await import('../hub-snapshots.ts');
     const request = (method: string) => new Request('http://local/x', { method, body: method === 'PUT' ? 'x' : undefined, headers: { authorization: `Bearer ${token}` } });
@@ -80,32 +80,25 @@ describe('listing, download, upload', () => {
   });
 });
 
-describe('the body limit', () => {
-  test('ARRA_MAX_BODY_KB is read as core reads it: a positive integer, else 1024', () => {
-    const k = (v?: string) => maxBodyBytes({ ARRA_MAX_BODY_KB: v }) / 1024;
-    expect([k(), k(''), k('64'), k(' 64 '), k('0'), k('-5'), k('1.5'), k('abc'), k('99999999999999999999')]).toEqual([1024, 1024, 64, 64, 1024, 1024, 1024, 1024, 1024]);
-  });
-  test('the plugin refuses a body over the limit by itself (arra does it first; this holds when it did not), and writes nothing', async () => {
-    process.env.ARRA_MAX_BODY_KB = '4';
-    const res = await call('PUT', `${URLS}/${NAME}`, as({ body: BLOB(5 * 1024) }));
-    expect([res.status, await res.json()]).toEqual([413, { error: 'Payload Too Large', message: 'Request body exceeds 4KB limit.', statusCode: 413, limitKb: 4 }]);
-    expect(existsSync(join(stored(), NAME))).toBe(false);
-    expect((await call('PUT', `${URLS}/${NAME}`, as({ body: BLOB(4 * 1024) }))).status).toBe(200);     // exactly the limit passes, as in core
-  });
-});
-
-describe('content types arra reads before the plugin runs', () => {
-  test('text, JSON and form bodies are gone by then: refused with 415, nothing written', async () => {
-    for (const [type, body] of [['text/plain', 'abc'], ['application/json', '{"a":1}'], ['application/x-www-form-urlencoded', 'a=b']]) {
-      const res = await call('PUT', `${URLS}/${NAME}`, as({ headers: { 'content-type': type }, body, ip: '100.64.0.1' } as never));
-      expect([type, res.status]).toEqual([type, 415]);
+describe('any content type: plugin.json says rawBody true, so arra hands over the bytes as core\'s parse: none did', () => {
+  test('text, JSON, form, ndjson and no type at all: the bytes are stored as they came', async () => {
+    const blob = BLOB(3000);
+    for (const type of ['text/plain', 'application/json', 'application/x-www-form-urlencoded', 'application/x-ndjson', 'application/zstd', '']) {
+      const res = await call('PUT', `${URLS}/${NAME}`, as({ headers: type ? { 'content-type': type } : {}, body: blob, ip: '100.64.0.1' } as never));
+      expect([type, res.status, (await res.json()).bytes]).toEqual([type, 200, 3000]);
+      expect([type, new Uint8Array(readFileSync(join(stored(), NAME)))]).toEqual([type, blob]);
+      rmSync(join(stored(), NAME));
     }
-    expect(existsSync(join(stored(), NAME))).toBe(false);
-    const consumed = new Request(`http://local${URLS}/${NAME}`, { method: 'PUT', body: 'abc', headers: { authorization: `Bearer ${token}`, 'content-type': 'text/plain' } });
-    await consumed.text();
+  });
+  test('an empty body stores an empty file, as core does', async () => {
+    expect((await call('PUT', `${URLS}/${NAME}`, as())).status).toBe(200);
+    expect(readFileSync(join(stored(), NAME)).length).toBe(0);
+  });
+  test('a host that did not hand over rawBody (no such host is supported: the gate wants 0.2.3) writes nothing and says 503', async () => {
     const { snapshotPut } = await import('../hub-snapshots.ts');
-    const res = await snapshotPut({ request: consumed, params: { file: NAME }, body: 'abc', host: { sdk: { version: '0.2.0' }, db: { all: () => [], get: () => null }, events: { emit: async () => 0 } } });
-    expect(res.status).toBe(415);
+    const request = new Request(`http://local${URLS}/${NAME}`, { method: 'PUT', body: 'abc', headers: { authorization: `Bearer ${token}` } });
+    const res = await snapshotPut({ request, params: { file: NAME }, host: { sdk: { version: '0.2.3' }, db: { all: () => [], get: () => null }, events: { emit: async () => 0 } } });
+    expect(res.status).toBe(503);
     expect(existsSync(join(stored(), NAME))).toBe(false);
   });
 });
