@@ -1,6 +1,6 @@
 {
   "name": "hub",
-  "version": "0.1.0",
+  "version": "26.12.8-alpha.1436",
   "sdk": "^0.2.3",
   "host": { "needs": ["db", "events"] },
   "description": "The hub door: the /api/federation/* routes other arra nodes call to join a hub, share notes, sync its vault, search it and move vector snapshots. Private addresses (tailnet, LAN) and node tokens only.",

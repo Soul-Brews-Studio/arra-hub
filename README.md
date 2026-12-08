@@ -74,3 +74,5 @@ just install    # copy this checkout to ~/.arra/plugins/hub
 ```
 
 Files stay at 250 lines or fewer. `PHASE-B.md` lists what changed in core when this plugin took the door over. `tests/golden/door.json` is core's own door (recorded from core `fe50c17d`, the last core with it); do NOT re-record it from a core without the door.
+
+Versioning: CalVer `yy.m.d-alpha.HMM`, `just calver` to bump.
