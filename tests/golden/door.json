@@ -1,0 +1,2033 @@
+{
+  "recordedFrom": "43983c533de9a6dc8e0a49e05b7ecd102673007e",
+  "rows": [
+    {
+      "name": "public: hub",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public: join",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public: join bad body",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/code\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'code' to be string but found: undefined\\\",\\n  \\\"expected\\\": {\\n    \\\"code\\\": \\\"\\\"\\n  },\\n  \\\"found\\\": {},\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/code\\\",\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'code' to be string but found: undefined\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "public: share",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public: vault",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public: search",
+      "method": "GET",
+      "path": "/api/federation/search?q=a",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public: doc",
+      "method": "GET",
+      "path": "/api/federation/doc/x",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public: snapshots",
+      "method": "GET",
+      "path": "/api/federation/snapshots",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public: snapshot get",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-m-abcdef0.tar.zst",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public: snapshot put",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-m-abcdef0.tar.zst",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public edge 172.32.0.1",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public edge 100.128.0.1",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public edge 100.63.255.255",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public edge 2001:db8::1",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "public edge ::ffff:8.8.8.8",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "private edge 172.16.0.9",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "private edge 100.64.0.1",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "private edge 100.127.255.255",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "private edge 192.168.1.5",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "private edge 10.1.2.3",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "private edge fd7a:115c:a1e0::1",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "private edge ::1",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "private edge 127.0.0.1",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "no address at all (in-process)",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "spoofed stamp is just the stamp",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"hub door is open to tailnet and LAN addresses only\",\"ok\":false}"
+    },
+    {
+      "name": "no token: vault",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node token required: arra join <hub url> --code <code>\",\"ok\":false}"
+    },
+    {
+      "name": "wrong token: vault",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"unknown node token\",\"ok\":false}"
+    },
+    {
+      "name": "no token: search",
+      "method": "GET",
+      "path": "/api/federation/search?q=a",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node token required: arra join <hub url> --code <code>\",\"ok\":false}"
+    },
+    {
+      "name": "wrong token: search",
+      "method": "GET",
+      "path": "/api/federation/search?q=a",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"unknown node token\",\"ok\":false}"
+    },
+    {
+      "name": "no token: doc",
+      "method": "GET",
+      "path": "/api/federation/doc/x",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node token required: arra join <hub url> --code <code>\",\"ok\":false}"
+    },
+    {
+      "name": "wrong token: doc",
+      "method": "GET",
+      "path": "/api/federation/doc/x",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"unknown node token\",\"ok\":false}"
+    },
+    {
+      "name": "no token: snapshots",
+      "method": "GET",
+      "path": "/api/federation/snapshots",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node token required: arra join <hub url> --code <code>\",\"ok\":false}"
+    },
+    {
+      "name": "wrong token: snapshots",
+      "method": "GET",
+      "path": "/api/federation/snapshots",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"unknown node token\",\"ok\":false}"
+    },
+    {
+      "name": "no token: snapshot get",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-m-abcdef0.tar.zst",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node token required: arra join <hub url> --code <code>\",\"ok\":false}"
+    },
+    {
+      "name": "wrong token: snapshot get",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-m-abcdef0.tar.zst",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"unknown node token\",\"ok\":false}"
+    },
+    {
+      "name": "no token: share",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node token required: arra join <hub url> --code <code>\",\"ok\":false}"
+    },
+    {
+      "name": "no token: snapshot put",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-m-abcdef0.tar.zst",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node token required: arra join <hub url> --code <code>\",\"ok\":false}"
+    },
+    {
+      "name": "basic auth is no token",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node token required: arra join <hub url> --code <code>\",\"ok\":false}"
+    },
+    {
+      "name": "hub before any node",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-2ebdb295436b440af25e980947d467a166eedb1156cc998df3ae558b10ea508d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "join: unknown code",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"unknown invite code\",\"ok\":false}"
+    },
+    {
+      "name": "join 422: no body",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"root\\\",\\n  \\\"message\\\": \\\"Expected object\\\",\\n  \\\"summary\\\": \\\"Expected object\\\",\\n  \\\"expected\\\": {\\n    \\\"code\\\": \\\"\\\"\\n  },\\n  \\\"errors\\\": [\\n    {\\n      \\\"summary\\\": \\\"Expected object\\\",\\n      \\\"type\\\": 46,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"object\\\",\\n        \\\"required\\\": [\\n          \\\"code\\\"\\n        ],\\n        \\\"properties\\\": {\\n          \\\"code\\\": {\\n            \\\"type\\\": \\\"string\\\"\\n          },\\n          \\\"label\\\": {\\n            \\\"type\\\": \\\"string\\\"\\n          },\\n          \\\"url\\\": {\\n            \\\"type\\\": \\\"string\\\"\\n          }\\n        },\\n        \\\"additionalProperties\\\": false\\n      },\\n      \\\"path\\\": \\\"\\\",\\n      \\\"message\\\": \\\"Expected object\\\",\\n      \\\"errors\\\": []\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "join 422: empty object",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/code\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'code' to be string but found: undefined\\\",\\n  \\\"expected\\\": {\\n    \\\"code\\\": \\\"\\\"\\n  },\\n  \\\"found\\\": {},\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/code\\\",\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'code' to be string but found: undefined\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "join 422: code number",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/code\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'code' to be string but found: 5\\\",\\n  \\\"expected\\\": {\\n    \\\"code\\\": \\\"\\\"\\n  },\\n  \\\"found\\\": {\\n    \\\"code\\\": 5\\n  },\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/code\\\",\\n      \\\"value\\\": 5,\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'code' to be string but found: 5\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "join 422: label number",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/label\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'label' to be string but found: 5\\\",\\n  \\\"expected\\\": {\\n    \\\"code\\\": \\\"\\\"\\n  },\\n  \\\"found\\\": {\\n    \\\"code\\\": \\\"x\\\",\\n    \\\"label\\\": 5\\n  },\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/label\\\",\\n      \\\"value\\\": 5,\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'label' to be string but found: 5\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "join 422: not json",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/code\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'code' to be string but found: undefined\\\",\\n  \\\"expected\\\": {\\n    \\\"code\\\": \\\"\\\"\\n  },\\n  \\\"found\\\": {},\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/code\\\",\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'code' to be string but found: undefined\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "join 422: array",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/code\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'code' to be string but found: undefined\\\",\\n  \\\"expected\\\": {\\n    \\\"code\\\": \\\"\\\"\\n  },\\n  \\\"found\\\": {},\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/code\\\",\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'code' to be string but found: undefined\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "owner: invite",
+      "method": "POST",
+      "path": "/api/arra/hub/invite",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"invite\":{\"hub\":\"soul-brews\",\"code\":\"<code>\",\"label\":\"node-a\",\"grant\":\"7d\",\"codeExpiresAt\":\"<time>\"}},\"ok\":true,\"invite\":{\"hub\":\"soul-brews\",\"code\":\"<code>\",\"label\":\"node-a\",\"grant\":\"7d\",\"codeExpiresAt\":\"<time>\"}}"
+    },
+    {
+      "name": "join",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"nodeId\":\"node-a-<n>\",\"token\":\"<token>\",\"expiresAt\":\"<time>\",\"grant\":\"7d\"},\"ok\":true,\"hub\":\"soul-brews\",\"nodeId\":\"node-a-<n>\",\"token\":\"<token>\",\"expiresAt\":\"<time>\",\"grant\":\"7d\"}"
+    },
+    {
+      "name": "join again: code already used",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 401,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"invite code already used\",\"ok\":false}"
+    },
+    {
+      "name": "hub with one node",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-96e00b02232d196c4f46366f23728a7eef68a70dcfccc7da432e1f0af70d2772\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":1},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":1}"
+    },
+    {
+      "name": "owner: nodes",
+      "method": "GET",
+      "path": "/api/arra/hub/nodes",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-4c74e8e07f2a238b2e9b4ef3a41439a48b919cd257eea4ffe60f7eda17dfbd5e\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"nodes\":[{\"id\":\"node-a-<n>\",\"label\":\"node-a\",\"url\":\"http://node-a.example.test\",\"joinedAt\":\"<time>\",\"expiresAt\":\"<time>\",\"lastSeenAt\":\"<time>\",\"lastIp\":\"100.64.0.7\",\"calls\":0,\"status\":\"active\",\"state\":\"active\",\"left\":\"7d left\"}],\"invites\":[{\"label\":\"node-a\",\"grant\":\"7d\",\"createdAt\":\"<time>\",\"codeExpiresAt\":\"<time>\",\"usedAt\":\"<time>\",\"usedBy\":\"node-a-<n>\",\"state\":\"used\"}]},\"ok\":true,\"nodes\":[{\"id\":\"node-a-<n>\",\"label\":\"node-a\",\"url\":\"http://node-a.example.test\",\"joinedAt\":\"<time>\",\"expiresAt\":\"<time>\",\"lastSeenAt\":\"<time>\",\"lastIp\":\"100.64.0.7\",\"calls\":0,\"status\":\"active\",\"state\":\"active\",\"left\":\"7d left\"}],\"invites\":[{\"label\":\"node-a\",\"grant\":\"7d\",\"createdAt\":\"<time>\",\"codeExpiresAt\":\"<time>\",\"usedAt\":\"<time>\",\"usedBy\":\"node-a-<n>\",\"state\":\"used\"}]}"
+    },
+    {
+      "name": "vault",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-af9189d0a13c6815aca6ba84994f00e90aed0e7c62a568f67d066f8d05fe4089\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"name\":\"soul-brews\",\"sha\":\"<sha>\",\"files\":[{\"rel\":\"README.md\",\"content\":\"# org vault\\n\"}]},\"ok\":true,\"name\":\"soul-brews\",\"sha\":\"<sha>\",\"files\":[{\"rel\":\"README.md\",\"content\":\"# org vault\\n\"}]}"
+    },
+    {
+      "name": "share a note",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"shared\":{\"vault\":\"soul-brews\",\"path\":\"<tmp>/vault/ψ/memory/shared/<date>_wedging-clay.md\",\"rel\":\"ψ/memory/shared/<date>_wedging-clay.md\",\"sha\":\"<sha>\",\"pushed\":false,\"created\":true}},\"ok\":true,\"shared\":{\"vault\":\"soul-brews\",\"path\":\"<tmp>/vault/ψ/memory/shared/<date>_wedging-clay.md\",\"rel\":\"ψ/memory/shared/<date>_wedging-clay.md\",\"sha\":\"<sha>\",\"pushed\":false,\"created\":true}}"
+    },
+    {
+      "name": "share the same note again",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"shared\":{\"vault\":\"soul-brews\",\"path\":\"<tmp>/vault/ψ/memory/shared/<date>_wedging-clay.md\",\"rel\":\"ψ/memory/shared/<date>_wedging-clay.md\",\"sha\":\"<sha>\",\"pushed\":false,\"created\":false}},\"ok\":true,\"shared\":{\"vault\":\"soul-brews\",\"path\":\"<tmp>/vault/ψ/memory/shared/<date>_wedging-clay.md\",\"rel\":\"ψ/memory/shared/<date>_wedging-clay.md\",\"sha\":\"<sha>\",\"pushed\":false,\"created\":false}}"
+    },
+    {
+      "name": "share Thai, no title",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"shared\":{\"vault\":\"soul-brews\",\"path\":\"<tmp>/vault/ψ/memory/shared/<date>_การนวดด-น.md\",\"rel\":\"ψ/memory/shared/<date>_การนวดด-น.md\",\"sha\":\"<sha>\",\"pushed\":false,\"created\":true}},\"ok\":true,\"shared\":{\"vault\":\"soul-brews\",\"path\":\"<tmp>/vault/ψ/memory/shared/<date>_การนวดด-น.md\",\"rel\":\"ψ/memory/shared/<date>_การนวดด-น.md\",\"sha\":\"<sha>\",\"pushed\":false,\"created\":true}}"
+    },
+    {
+      "name": "share 422: empty text",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/text\\\",\\n  \\\"message\\\": \\\"Expected string length greater or equal to 1\\\",\\n  \\\"summary\\\": \\\"Expected string length greater or equal to 1\\\",\\n  \\\"expected\\\": {\\n    \\\"text\\\": \\\" \\\"\\n  },\\n  \\\"found\\\": {\\n    \\\"text\\\": \\\"\\\"\\n  },\\n  \\\"errors\\\": [\\n    {\\n      \\\"summary\\\": \\\"Expected string length greater or equal to 1\\\",\\n      \\\"type\\\": 52,\\n      \\\"schema\\\": {\\n        \\\"minLength\\\": 1,\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/text\\\",\\n      \\\"value\\\": \\\"\\\",\\n      \\\"message\\\": \\\"Expected string length greater or equal to 1\\\",\\n      \\\"errors\\\": []\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "share 422: no text",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/text\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'text' to be string but found: undefined\\\",\\n  \\\"expected\\\": {\\n    \\\"text\\\": \\\" \\\"\\n  },\\n  \\\"found\\\": {},\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"minLength\\\": 1,\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/text\\\",\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'text' to be string but found: undefined\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "share 422: text number",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/text\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'text' to be string but found: 5\\\",\\n  \\\"expected\\\": {\\n    \\\"text\\\": \\\" \\\"\\n  },\\n  \\\"found\\\": {\\n    \\\"text\\\": 5\\n  },\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"minLength\\\": 1,\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/text\\\",\\n      \\\"value\\\": 5,\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'text' to be string but found: 5\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "share 422: concepts not strings",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/concepts/0\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'concepts.0' to be string but found: 1\\\",\\n  \\\"expected\\\": {\\n    \\\"text\\\": \\\" \\\"\\n  },\\n  \\\"found\\\": {\\n    \\\"text\\\": \\\"a\\\",\\n    \\\"concepts\\\": [\\n      1\\n    ]\\n  },\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/concepts/0\\\",\\n      \\\"value\\\": 1,\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'concepts.0' to be string but found: 1\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "share 422: title number",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"/title\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'title' to be string but found: 3\\\",\\n  \\\"expected\\\": {\\n    \\\"text\\\": \\\" \\\"\\n  },\\n  \\\"found\\\": {\\n    \\\"text\\\": \\\"a\\\",\\n    \\\"title\\\": 3\\n  },\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/title\\\",\\n      \\\"value\\\": 3,\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'title' to be string but found: 3\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "share 422: no body",
+      "method": "POST",
+      "path": "/api/federation/share",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"body\\\",\\n  \\\"property\\\": \\\"root\\\",\\n  \\\"message\\\": \\\"Expected object\\\",\\n  \\\"summary\\\": \\\"Expected object\\\",\\n  \\\"expected\\\": {\\n    \\\"text\\\": \\\" \\\"\\n  },\\n  \\\"errors\\\": [\\n    {\\n      \\\"summary\\\": \\\"Expected object\\\",\\n      \\\"type\\\": 46,\\n      \\\"schema\\\": {\\n        \\\"type\\\": \\\"object\\\",\\n        \\\"required\\\": [\\n          \\\"text\\\"\\n        ],\\n        \\\"properties\\\": {\\n          \\\"text\\\": {\\n            \\\"minLength\\\": 1,\\n            \\\"type\\\": \\\"string\\\"\\n          },\\n          \\\"title\\\": {\\n            \\\"type\\\": \\\"string\\\"\\n          },\\n          \\\"concepts\\\": {\\n            \\\"type\\\": \\\"array\\\",\\n            \\\"items\\\": {\\n              \\\"type\\\": \\\"string\\\"\\n            }\\n          }\\n        },\\n        \\\"additionalProperties\\\": false\\n      },\\n      \\\"path\\\": \\\"\\\",\\n      \\\"message\\\": \\\"Expected object\\\",\\n      \\\"errors\\\": []\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "vault after share",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-166b1118414f535a64fcc3d7762af4aa9a960b05da32b705739094bb6c140ab6\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"name\":\"soul-brews\",\"sha\":\"<sha>\",\"files\":[{\"rel\":\"README.md\",\"content\":\"# org vault\\n\"},{\"rel\":\"ψ/memory/shared/<date>_wedging-clay.md\",\"content\":\"---\\ntitle: \\\"Wedging clay\\\"\\ntype: learning\\nshared_by: \\\"node-a\\\"\\nshared_at: <time>\\nconcepts: [\\\"clay\\\", \\\"wedging\\\"]\\n---\\n\\n# Wedging clay\\nRam-head wedging removes air pockets.\\n\"},{\"rel\":\"ψ/memory/shared/<date>_การนวดด-น.md\",\"content\":\"---\\ntitle: \\\"การนวดดิน\\\"\\ntype: learning\\nshared_by: \\\"node-a\\\"\\nshared_at: <time>\\n---\\n\\n# การนวดดิน\\nนวดดินให้เนียนก่อนปั้น ภาษาไทย ทดสอบ\\n\"}]},\"ok\":true,\"name\":\"soul-brews\",\"sha\":\"<sha>\",\"files\":[{\"rel\":\"README.md\",\"content\":\"# org vault\\n\"},{\"rel\":\"ψ/memory/shared/<date>_wedging-clay.md\",\"content\":\"---\\ntitle: \\\"Wedging clay\\\"\\ntype: learning\\nshared_by: \\\"node-a\\\"\\nshared_at: <time>\\nconcepts: [\\\"clay\\\", \\\"wedging\\\"]\\n---\\n\\n# Wedging clay\\nRam-head wedging removes air pockets.\\n\"},{\"rel\":\"ψ/memory/shared/<date>_การนวดด-น.md\",\"content\":\"---\\ntitle: \\\"การนวดดิน\\\"\\ntype: learning\\nshared_by: \\\"node-a\\\"\\nshared_at: <time>\\n---\\n\\n# การนวดดิน\\nนวดดินให้เนียนก่อนปั้น ภาษาไทย ทดสอบ\\n\"}]}"
+    },
+    {
+      "name": "search wedging",
+      "method": "GET",
+      "path": "/api/federation/search?q=wedging",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-80dff34be9c705d144e3cae73af9ae537adb4379ab25cb3595eb5b1d666ba06d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"wedging\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":0,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"wedging\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":0,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]}"
+    },
+    {
+      "name": "search clay",
+      "method": "GET",
+      "path": "/api/federation/search?q=clay",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-d662fd8db548894a46afcbe0ff3f33230bb8226875067c162fe23c1419ddaa7b\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"clay\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":1.1391,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"clay\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":1.1391,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]}"
+    },
+    {
+      "name": "search Wedging%20clay",
+      "method": "GET",
+      "path": "/api/federation/search?q=Wedging%20clay",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-1a6906866f7256584a64bdb16cfd3aebb3d53ac0a5a47dc5d4ca3e90fb66125b\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"Wedging clay\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":1.1391,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"Wedging clay\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":1.1391,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]}"
+    },
+    {
+      "name": "search %E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2",
+      "method": "GET",
+      "path": "/api/federation/search?q=%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-606f0085cf03d817771f9124b344baf471de4d44da4b18774eec1916a894c42a\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"ภาษาไทย\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_การนวดด-น.md\",\"title\":\"การนวดดิน\",\"score\":0.631,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_การนวดด-น.md\"}]}]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"ภาษาไทย\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_การนวดด-น.md\",\"title\":\"การนวดดิน\",\"score\":0.631,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_การนวดด-น.md\"}]}]}"
+    },
+    {
+      "name": "search %E0%B8%99%E0%B8%A7%E0%B8%94%E0%B8%94%E0%B8%B4%E0%B8%99",
+      "method": "GET",
+      "path": "/api/federation/search?q=%E0%B8%99%E0%B8%A7%E0%B8%94%E0%B8%94%E0%B8%B4%E0%B8%99",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-4000b34c4803530b50136c3731f769410753f97a9478f9a5f289ab8c7e895014\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"นวดดิน\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_การนวดด-น.md\",\"title\":\"การนวดดิน\",\"score\":0.9429,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_การนวดด-น.md\"}]}]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"นวดดิน\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_การนวดด-น.md\",\"title\":\"การนวดดิน\",\"score\":0.9429,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_การนวดด-น.md\"}]}]}"
+    },
+    {
+      "name": "search self:wedging",
+      "method": "GET",
+      "path": "/api/federation/search?q=self:wedging",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-720722a8e4bd43977c23a9209529331919e8baa038d57f7b1277fb79e3f1e67a\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"self:wedging\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":0,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"self:wedging\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":0,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]}"
+    },
+    {
+      "name": "search shared:clay",
+      "method": "GET",
+      "path": "/api/federation/search?q=shared:clay",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-f0c4aab8d7689d8eea7347d87973e93d884c22eebeabd309c18361a2ebc13e08\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"shared:clay\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":1.1391,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"shared:clay\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":1.1391,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]}"
+    },
+    {
+      "name": "search secret",
+      "method": "GET",
+      "path": "/api/federation/search?q=secret",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-908bc5a67253214669ed9f69ccd18ed2fe8890c64746caf0b00f7376e6094073\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"secret\",\"groups\":[]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"secret\",\"groups\":[]}"
+    },
+    {
+      "name": "search !!!",
+      "method": "GET",
+      "path": "/api/federation/search?q=!!!",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-1e7f0d1c3332a3344bcefa821774ff3bb97d6e666c5ed71fc5619e0ba65b650d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"!!!\",\"groups\":[]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"!!!\",\"groups\":[]}"
+    },
+    {
+      "name": "search nonexistentterm",
+      "method": "GET",
+      "path": "/api/federation/search?q=nonexistentterm",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-0638e1e10c7859e40bdd338ad6d256c30deb3f540e08d2eb27b58d020a76903f\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"nonexistentterm\",\"groups\":[]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"nonexistentterm\",\"groups\":[]}"
+    },
+    {
+      "name": "search a.b:c(d)",
+      "method": "GET",
+      "path": "/api/federation/search?q=a.b:c(d)",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-695771473b4f02f67d173bfd3278569a96a67edc820dd8d684e7f2c65476fe7f\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"a.b:c(d)\",\"groups\":[]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"a.b:c(d)\",\"groups\":[]}"
+    },
+    {
+      "name": "search limit=1",
+      "method": "GET",
+      "path": "/api/federation/search?q=wedging&limit=1",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-80dff34be9c705d144e3cae73af9ae537adb4379ab25cb3595eb5b1d666ba06d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"wedging\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":0,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"wedging\",\"groups\":[{\"source\":\"hub:soul-brews\",\"ranking\":\"fts (bm25)\",\"results\":[{\"n\":1,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"title\":\"Wedging clay\",\"score\":0,\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\"}]}]}"
+    },
+    {
+      "name": "search limit=0",
+      "method": "GET",
+      "path": "/api/federation/search?q=wedging&limit=0",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-b941b0381fa82acad8c7bbb85193ebd7474a5819ee32f23ca651fbae3fae4ede\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"wedging\",\"groups\":[]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"wedging\",\"groups\":[]}"
+    },
+    {
+      "name": "search limit=abc",
+      "method": "GET",
+      "path": "/api/federation/search?q=wedging&limit=abc",
+      "status": 500,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Internal Server Error\",\"code\":500,\"details\":{\"message\":\"datatype mismatch\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "search limit=-1",
+      "method": "GET",
+      "path": "/api/federation/search?q=wedging&limit=-1",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-b941b0381fa82acad8c7bbb85193ebd7474a5819ee32f23ca651fbae3fae4ede\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"wedging\",\"groups\":[]},\"ok\":true,\"hub\":\"soul-brews\",\"query\":\"wedging\",\"groups\":[]}"
+    },
+    {
+      "name": "search no q",
+      "method": "GET",
+      "path": "/api/federation/search",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"query\\\",\\n  \\\"property\\\": \\\"/q\\\",\\n  \\\"message\\\": \\\"Expected string\\\",\\n  \\\"summary\\\": \\\"Expected property 'q' to be string but found: undefined\\\",\\n  \\\"expected\\\": {\\n    \\\"q\\\": \\\" \\\"\\n  },\\n  \\\"found\\\": {},\\n  \\\"errors\\\": [\\n    {\\n      \\\"type\\\": 54,\\n      \\\"schema\\\": {\\n        \\\"minLength\\\": 1,\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/q\\\",\\n      \\\"message\\\": \\\"Expected string\\\",\\n      \\\"errors\\\": [],\\n      \\\"summary\\\": \\\"Expected property 'q' to be string but found: undefined\\\"\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "search empty q",
+      "method": "GET",
+      "path": "/api/federation/search?q=",
+      "status": 422,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Unprocessable Entity\",\"code\":422,\"details\":{\"message\":\"{\\n  \\\"type\\\": \\\"validation\\\",\\n  \\\"on\\\": \\\"query\\\",\\n  \\\"property\\\": \\\"/q\\\",\\n  \\\"message\\\": \\\"Expected string length greater or equal to 1\\\",\\n  \\\"summary\\\": \\\"Expected string length greater or equal to 1\\\",\\n  \\\"expected\\\": {\\n    \\\"q\\\": \\\" \\\"\\n  },\\n  \\\"found\\\": {\\n    \\\"q\\\": \\\"\\\"\\n  },\\n  \\\"errors\\\": [\\n    {\\n      \\\"summary\\\": \\\"Expected string length greater or equal to 1\\\",\\n      \\\"type\\\": 52,\\n      \\\"schema\\\": {\\n        \\\"minLength\\\": 1,\\n        \\\"type\\\": \\\"string\\\"\\n      },\\n      \\\"path\\\": \\\"/q\\\",\\n      \\\"value\\\": \\\"\\\",\\n      \\\"message\\\": \\\"Expected string length greater or equal to 1\\\",\\n      \\\"errors\\\": []\\n    }\\n  ]\\n}\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "search blank q",
+      "method": "GET",
+      "path": "/api/federation/search?q=%20%20",
+      "status": 500,
+      "headers": {
+        "content-type": "application/json",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Internal Server Error\",\"code\":500,\"details\":{\"message\":\"empty query\",\"correlationId\":\"<uuid>\"}}"
+    },
+    {
+      "name": "doc",
+      "method": "GET",
+      "path": "/api/federation/doc/hub%3Asoul-brews%3A%CF%88%2Fmemory%2Fshared%2F2026-12-08_wedging-clay.md",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-10bf85b1618e3558f0d975b4c01d517215ca73a31418236761ee1ab599c8e53e\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"source\":\"hub:soul-brews\",\"type\":\"learning\",\"title\":\"Wedging clay\",\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\",\"created_by\":\"node-a\",\"superseded_by\":null,\"content\":\"# Wedging clay\\nRam-head wedging removes air pockets.\"},\"ok\":true,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"source\":\"hub:soul-brews\",\"type\":\"learning\",\"title\":\"Wedging clay\",\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\",\"created_by\":\"node-a\",\"superseded_by\":null,\"content\":\"# Wedging clay\\nRam-head wedging removes air pockets.\"}"
+    },
+    {
+      "name": "doc double-encoded",
+      "method": "GET",
+      "path": "/api/federation/doc/hub%253Asoul-brews%253A%25CF%2588%252Fmemory%252Fshared%252F2026-12-08_wedging-clay.md",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-10bf85b1618e3558f0d975b4c01d517215ca73a31418236761ee1ab599c8e53e\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"source\":\"hub:soul-brews\",\"type\":\"learning\",\"title\":\"Wedging clay\",\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\",\"created_by\":\"node-a\",\"superseded_by\":null,\"content\":\"# Wedging clay\\nRam-head wedging removes air pockets.\"},\"ok\":true,\"id\":\"hub:soul-brews:ψ/memory/shared/<date>_wedging-clay.md\",\"source\":\"hub:soul-brews\",\"type\":\"learning\",\"title\":\"Wedging clay\",\"source_file\":\"hub:soul-brews/ψ/memory/shared/<date>_wedging-clay.md\",\"created_by\":\"node-a\",\"superseded_by\":null,\"content\":\"# Wedging clay\\nRam-head wedging removes air pockets.\"}"
+    },
+    {
+      "name": "doc: a private row is not found",
+      "method": "GET",
+      "path": "/api/federation/doc/private-doc-1",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"no shared document private-doc-1\",\"ok\":false}"
+    },
+    {
+      "name": "doc: no such id",
+      "method": "GET",
+      "path": "/api/federation/doc/hub:nope:x.md",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"no shared document hub:nope:x.md\",\"ok\":false}"
+    },
+    {
+      "name": "doc: no id",
+      "method": "GET",
+      "path": "/api/federation/doc/",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Not Found\",\"code\":404,\"details\":{\"path\":\"/api/federation/doc/\",\"method\":\"GET\"}}"
+    },
+    {
+      "name": "snapshots, none yet",
+      "method": "GET",
+      "path": "/api/federation/snapshots",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-18b69a467255ccaef58953d658638c0dcd47907e134e57f3176bd677114f6299\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"snapshots\":[]},\"ok\":true,\"snapshots\":[]}"
+    },
+    {
+      "name": "snapshot get, none yet",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"no snapshot lancedb-test-model-abcdef0123.tar.zst\",\"ok\":false}"
+    },
+    {
+      "name": "snapshot put bad name evil.tar.zst",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/evil.tar.zst",
+      "status": 400,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"snapshot name must be lancedb-<model>-<sha>.tar.zst\",\"ok\":false}"
+    },
+    {
+      "name": "snapshot get bad name evil.tar.zst",
+      "method": "GET",
+      "path": "/api/federation/snapshots/evil.tar.zst",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"no snapshot evil.tar.zst\",\"ok\":false}"
+    },
+    {
+      "name": "snapshot put bad name ..%2Fx",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/..%2Fx",
+      "status": 400,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"snapshot name must be lancedb-<model>-<sha>.tar.zst\",\"ok\":false}"
+    },
+    {
+      "name": "snapshot get bad name ..%2Fx",
+      "method": "GET",
+      "path": "/api/federation/snapshots/..%2Fx",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"no snapshot ..%2Fx\",\"ok\":false}"
+    },
+    {
+      "name": "snapshot put bad name lancedb-X-abcdef0.tar.zst",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-X-abcdef0.tar.zst",
+      "status": 400,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"snapshot name must be lancedb-<model>-<sha>.tar.zst\",\"ok\":false}"
+    },
+    {
+      "name": "snapshot get bad name lancedb-X-abcdef0.tar.zst",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-X-abcdef0.tar.zst",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"no snapshot lancedb-X-abcdef0.tar.zst\",\"ok\":false}"
+    },
+    {
+      "name": "snapshot put bad name lancedb-m-xyz.tar.zst",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-m-xyz.tar.zst",
+      "status": 400,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"snapshot name must be lancedb-<model>-<sha>.tar.zst\",\"ok\":false}"
+    },
+    {
+      "name": "snapshot get bad name lancedb-m-xyz.tar.zst",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-m-xyz.tar.zst",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"no snapshot lancedb-m-xyz.tar.zst\",\"ok\":false}"
+    },
+    {
+      "name": "snapshot put no content-type",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10015,\"from\":\"node-a-<n>\"},\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10015,\"from\":\"node-a-<n>\"}"
+    },
+    {
+      "name": "snapshot get after put no content-type",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/zstd",
+        "etag": "\"sha256-ae33560f3ce7ae1a052d3526dc660811430d81fb4cbf693abb9d1abab4596a01\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "10015 bytes sha256:ae33560f3ce7ae1a052d3526dc660811430d81fb4cbf693abb9d1abab4596a01"
+    },
+    {
+      "name": "snapshot put application/zstd",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10016,\"from\":\"node-a-<n>\"},\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10016,\"from\":\"node-a-<n>\"}"
+    },
+    {
+      "name": "snapshot get after put application/zstd",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/zstd",
+        "etag": "\"sha256-5f9e860c5442ad079f6c3c2b9bbe5e341b87128949f9ea9dcc83c33b50d50481\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "10016 bytes sha256:5f9e860c5442ad079f6c3c2b9bbe5e341b87128949f9ea9dcc83c33b50d50481"
+    },
+    {
+      "name": "snapshot put application/octet-stream",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10024,\"from\":\"node-a-<n>\"},\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10024,\"from\":\"node-a-<n>\"}"
+    },
+    {
+      "name": "snapshot get after put application/octet-stream",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/zstd",
+        "etag": "\"sha256-8a13af100a569d8285a64d08cfe23931c9bb5fc1527e6f0c7ffae805597e07f0\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "10024 bytes sha256:8a13af100a569d8285a64d08cfe23931c9bb5fc1527e6f0c7ffae805597e07f0"
+    },
+    {
+      "name": "snapshot put text/plain",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10010,\"from\":\"node-a-<n>\"},\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10010,\"from\":\"node-a-<n>\"}"
+    },
+    {
+      "name": "snapshot get after put text/plain",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/zstd",
+        "etag": "\"sha256-ac1a175a952aad6273b03e4c29bfeceddf6e205f4be9f6cd1c21f9e895f0224a\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "10010 bytes sha256:ac1a175a952aad6273b03e4c29bfeceddf6e205f4be9f6cd1c21f9e895f0224a"
+    },
+    {
+      "name": "snapshot put application/json",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10016,\"from\":\"node-a-<n>\"},\"ok\":true,\"file\":\"lancedb-test-model-abcdef0123.tar.zst\",\"bytes\":10016,\"from\":\"node-a-<n>\"}"
+    },
+    {
+      "name": "snapshot get after put application/json",
+      "method": "GET",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/zstd",
+        "etag": "\"sha256-5f9e860c5442ad079f6c3c2b9bbe5e341b87128949f9ea9dcc83c33b50d50481\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "10016 bytes sha256:5f9e860c5442ad079f6c3c2b9bbe5e341b87128949f9ea9dcc83c33b50d50481"
+    },
+    {
+      "name": "snapshot put empty body",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-empty-abcdef0.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"file\":\"lancedb-empty-abcdef0.tar.zst\",\"bytes\":0,\"from\":\"node-a-<n>\"},\"ok\":true,\"file\":\"lancedb-empty-abcdef0.tar.zst\",\"bytes\":0,\"from\":\"node-a-<n>\"}"
+    },
+    {
+      "name": "snapshots list",
+      "method": "GET",
+      "path": "/api/federation/snapshots",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-c5234b36d7ebc5b25777d7521b9c7d9efbb1aa49c0ecf3bc5dd11672cb06d2e1\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"snapshots\":[\"lancedb-empty-abcdef0.tar.zst\",\"lancedb-test-model-abcdef0123.tar.zst\"]},\"ok\":true,\"snapshots\":[\"lancedb-empty-abcdef0.tar.zst\",\"lancedb-test-model-abcdef0123.tar.zst\"]}"
+    },
+    {
+      "name": "snapshot put over the body limit (64 KB)",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-big-abcdef0.tar.zst",
+      "status": 413,
+      "headers": {
+        "content-type": "application/json;charset=utf-8"
+      },
+      "text": "{\"error\":\"Payload Too Large\",\"message\":\"Request body exceeds 64KB limit.\",\"statusCode\":413,\"correlationId\":\"<uuid>\",\"limitKb\":64}"
+    },
+    {
+      "name": "snapshot put just under the limit",
+      "method": "PUT",
+      "path": "/api/federation/snapshots/lancedb-big-abcdef1.tar.zst",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"file\":\"lancedb-big-abcdef1.tar.zst\",\"bytes\":61440,\"from\":\"node-a-<n>\"},\"ok\":true,\"file\":\"lancedb-big-abcdef1.tar.zst\",\"bytes\":61440,\"from\":\"node-a-<n>\"}"
+    },
+    {
+      "name": "snapshots list at the end",
+      "method": "GET",
+      "path": "/api/federation/snapshots",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-c65d9b875cd2679d98f08c0af08af168ac943016c452b585a0ebbcb032399385\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"snapshots\":[\"lancedb-big-abcdef1.tar.zst\",\"lancedb-empty-abcdef0.tar.zst\",\"lancedb-test-model-abcdef0123.tar.zst\"]},\"ok\":true,\"snapshots\":[\"lancedb-big-abcdef1.tar.zst\",\"lancedb-empty-abcdef0.tar.zst\",\"lancedb-test-model-abcdef0123.tar.zst\"]}"
+    },
+    {
+      "name": "owner: revoke",
+      "method": "POST",
+      "path": "/api/arra/hub/revoke",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"node\":\"node-a-<n>\",\"revokedAt\":\"<time>\",\"retired\":{\"file\":\"<tmp>/vault/RETIRED.md\",\"row\":\"| <time> | hub node node-a-<n> (node-a) | machine retired | nothing | arra hub invite --label node-a, then arra join on that machine | soul-brews |\",\"committed\":true,\"pushed\":false}},\"ok\":true,\"node\":\"node-a-<n>\",\"revokedAt\":\"<time>\",\"retired\":{\"file\":\"<tmp>/vault/RETIRED.md\",\"row\":\"| <time> | hub node node-a-<n> (node-a) | machine retired | nothing | arra hub invite --label node-a, then arra join on that machine | soul-brews |\",\"committed\":true,\"pushed\":false}}"
+    },
+    {
+      "name": "revoked: vault",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node node-a-<n> was revoked\",\"ok\":false}"
+    },
+    {
+      "name": "revoked: search",
+      "method": "GET",
+      "path": "/api/federation/search?q=clay",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node node-a-<n> was revoked\",\"ok\":false}"
+    },
+    {
+      "name": "revoked: snapshots",
+      "method": "GET",
+      "path": "/api/federation/snapshots",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node node-a-<n> was revoked\",\"ok\":false}"
+    },
+    {
+      "name": "owner: invite 2",
+      "method": "POST",
+      "path": "/api/arra/hub/invite",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"invite\":{\"hub\":\"soul-brews\",\"code\":\"<code>\",\"label\":\"guest\",\"grant\":\"1h\",\"codeExpiresAt\":\"<time>\"}},\"ok\":true,\"invite\":{\"hub\":\"soul-brews\",\"code\":\"<code>\",\"label\":\"guest\",\"grant\":\"1h\",\"codeExpiresAt\":\"<time>\"}}"
+    },
+    {
+      "name": "join 2",
+      "method": "POST",
+      "path": "/api/federation/join",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"nodeId\":\"guest-<n>\",\"token\":\"<token>\",\"expiresAt\":\"<time>\",\"grant\":\"1h\"},\"ok\":true,\"hub\":\"soul-brews\",\"nodeId\":\"guest-<n>\",\"token\":\"<token>\",\"expiresAt\":\"<time>\",\"grant\":\"1h\"}"
+    },
+    {
+      "name": "guest vault",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-f70d053568931ffd5b9c7e9165bc7a59d13c842cb9a3a873548ddce87dadc04d\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"name\":\"soul-brews\",\"sha\":\"<sha>\",\"files\":[{\"rel\":\"README.md\",\"content\":\"# org vault\\n\"},{\"rel\":\"RETIRED.md\",\"content\":\"# RETIRED\\n\\nThings that ceased, by hand (arise · stand · cease). Nothing here was deleted: each row says\\nwhere it went and how to bring it back.\\n\\n| when | thing | why | successor | how to bring back | by |\\n|---|---|---|---|---|---|\\n| <time> | hub node node-a-<n> (node-a) | machine retired | nothing | arra hub invite --label node-a, then arra join on that machine | soul-brews |\\n\"},{\"rel\":\"ψ/memory/shared/<date>_wedging-clay.md\",\"content\":\"---\\ntitle: \\\"Wedging clay\\\"\\ntype: learning\\nshared_by: \\\"node-a\\\"\\nshared_at: <time>\\nconcepts: [\\\"clay\\\", \\\"wedging\\\"]\\n---\\n\\n# Wedging clay\\nRam-head wedging removes air pockets.\\n\"},{\"rel\":\"ψ/memory/shared/<date>_การนวดด-น.md\",\"content\":\"---\\ntitle: \\\"การนวดดิน\\\"\\ntype: learning\\nshared_by: \\\"node-a\\\"\\nshared_at: <time>\\n---\\n\\n# การนวดดิน\\nนวดดินให้เนียนก่อนปั้น ภาษาไทย ทดสอบ\\n\"}]},\"ok\":true,\"name\":\"soul-brews\",\"sha\":\"<sha>\",\"files\":[{\"rel\":\"README.md\",\"content\":\"# org vault\\n\"},{\"rel\":\"RETIRED.md\",\"content\":\"# RETIRED\\n\\nThings that ceased, by hand (arise · stand · cease). Nothing here was deleted: each row says\\nwhere it went and how to bring it back.\\n\\n| when | thing | why | successor | how to bring back | by |\\n|---|---|---|---|---|---|\\n| <time> | hub node node-a-<n> (node-a) | machine retired | nothing | arra hub invite --label node-a, then arra join on that machine | soul-brews |\\n\"},{\"rel\":\"ψ/memory/shared/<date>_wedging-clay.md\",\"content\":\"---\\ntitle: \\\"Wedging clay\\\"\\ntype: learning\\nshared_by: \\\"node-a\\\"\\nshared_at: <time>\\nconcepts: [\\\"clay\\\", \\\"wedging\\\"]\\n---\\n\\n# Wedging clay\\nRam-head wedging removes air pockets.\\n\"},{\"rel\":\"ψ/memory/shared/<date>_การนวดด-น.md\",\"content\":\"---\\ntitle: \\\"การนวดดิน\\\"\\ntype: learning\\nshared_by: \\\"node-a\\\"\\nshared_at: <time>\\n---\\n\\n# การนวดดิน\\nนวดดินให้เนียนก่อนปั้น ภาษาไทย ทดสอบ\\n\"}]}"
+    },
+    {
+      "name": "expired: vault",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node guest-<n> expired at <time>: ask for a new invite\",\"ok\":false}"
+    },
+    {
+      "name": "the first token is still refused",
+      "method": "GET",
+      "path": "/api/federation/vault",
+      "status": 403,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"node node-a-<n> was revoked\",\"ok\":false}"
+    },
+    {
+      "name": "hub after: one active node at most",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-be6ce8ef895c6d41ac6a91e62176c4cf1fd8f9c5c70f3b44107d361371d5f676\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "unknown path under the prefix",
+      "method": "GET",
+      "path": "/api/federation/nonexistent",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Not Found\",\"code\":404,\"details\":{\"path\":\"/api/federation/nonexistent\",\"method\":\"GET\"}}"
+    },
+    {
+      "name": "wrong method: POST /hub",
+      "method": "POST",
+      "path": "/api/federation/hub",
+      "status": 405,
+      "headers": {
+        "allow": "GET",
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Method Not Allowed\",\"code\":405,\"details\":{\"path\":\"/api/federation/hub\",\"method\":\"POST\",\"allowedMethods\":[\"GET\"]}}"
+    },
+    {
+      "name": "wrong method: GET /join",
+      "method": "GET",
+      "path": "/api/federation/join",
+      "status": 405,
+      "headers": {
+        "allow": "POST",
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Method Not Allowed\",\"code\":405,\"details\":{\"path\":\"/api/federation/join\",\"method\":\"GET\",\"allowedMethods\":[\"POST\"]}}"
+    },
+    {
+      "name": "wrong method: DELETE /snapshots/x",
+      "method": "DELETE",
+      "path": "/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst",
+      "status": 405,
+      "headers": {
+        "allow": "GET, PUT",
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Method Not Allowed\",\"code\":405,\"details\":{\"path\":\"/api/federation/snapshots/lancedb-test-model-abcdef0123.tar.zst\",\"method\":\"DELETE\",\"allowedMethods\":[\"GET\",\"PUT\"]}}"
+    },
+    {
+      "name": "versioned path /api/v1/federation/hub",
+      "method": "GET",
+      "path": "/api/v1/federation/hub",
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":false,\"error\":\"Not Found\",\"code\":404,\"details\":{\"path\":\"/api/v1/federation/hub\",\"method\":\"GET\"}}"
+    },
+    {
+      "name": "the state file is on disk",
+      "method": "GET",
+      "path": "/api/federation/hub",
+      "status": 200,
+      "headers": {
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-type": "application/json",
+        "etag": "\"sha256-be6ce8ef895c6d41ac6a91e62176c4cf1fd8f9c5c70f3b44107d361371d5f676\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-api-version": "v1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "0"
+      },
+      "text": "{\"success\":true,\"data\":{\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0},\"ok\":true,\"hub\":\"soul-brews\",\"sha\":\"<sha>\",\"nodes\":0}"
+    },
+    {
+      "name": "hub-state.json holds no secrets",
+      "method": "-",
+      "path": "-",
+      "status": 0,
+      "headers": {},
+      "text": "{\"hasToken\":false,\"hasCode\":false}"
+    }
+  ]
+}

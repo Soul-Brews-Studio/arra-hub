@@ -1,0 +1,72 @@
+# arra-hub
+
+The hub door of arra as a plugin: the nine routes under `/api/federation/` that other nodes call to join a hub, share notes, sync its vault, search it and move vector snapshots. It was `src/routes/hub` in core. The owner side (`/api/arra/*`: invite, nodes, revoke, status, the `arra` CLI, the `oracle_hub` and `oracle_vault` tools) and the Studio Hub page stay in core.
+
+## Install
+
+```
+maw plugin install Soul-Brews-Studio/arra-hub
+arra plugin install Soul-Brews-Studio/arra-hub
+```
+
+Update: `maw plugin update hub`
+
+No restart: the plugin lands in `~/.arra/plugins/hub` and the routes answer at once. Not installed, or switched off, means every route is a 404: the door is shut. Needs Bun and an arra with plugin SDK 0.2.0 or newer.
+
+## Quick start
+
+A box becomes a hub with `arra init --hub --name <name> --vault <path>` (core). The owner makes an invite (core), another node joins and shares through the door:
+
+```
+arra hub invite --for 1h --label laptop      # on the hub: prints a one-use code (good for 10 minutes)
+arra join <hub url> --code <code>            # on the other node
+arra share --text "a note" --vault hub:<name> # commit a note into the hub vault
+arra sync                                    # pull the hub vault, index it as hub:<name>
+```
+
+| route | who | answers |
+|---|---|---|
+| `GET /api/federation/hub` | private address | `{ ok, hub, sha, nodes }` for `arra discover` |
+| `POST /api/federation/join` | private address, one-use code | `{ ok, hub, nodeId, token, expiresAt, grant }` |
+| `POST /api/federation/share` | + node token | commits a note into the hub vault: `{ ok, shared }` |
+| `GET /api/federation/vault` | + node token | the vault's markdown and commit, for `arra sync` |
+| `GET /api/federation/search?q=&limit=` | + node token | shared rows only: ids, titles, scores |
+| `GET /api/federation/doc/:id` | + node token | one shared document, never a private row |
+| `GET /api/federation/snapshots` | + node token | the snapshots the hub holds |
+| `GET` / `PUT /api/federation/snapshots/:file` | + node token | download / upload `lancedb-<model>-<sha>.tar.zst` |
+
+## Configuration
+
+No settings of its own. It reads the data dir core uses (`ORACLE_DATA_DIR`, else `~/.arra-oracle-v2`): `arra.json` (the hub and its vault), `hub-state.json` (invite code hashes and joined nodes, mode 0600), `snapshots/`.
+
+| env | default | what |
+|---|---|---|
+| `ORACLE_DATA_DIR` | `~/.arra-oracle-v2` | where the three files above live |
+| `ARRA_MAX_BODY_KB` | `1024` | arra's body limit; a snapshot upload over it is a 413 (raise it for real snapshots) |
+| `ARRA_REQUEST_TIMEOUT_MS` | `30000` | arra's whole-request cap; a slow upload needs it raised too |
+
+## Safety
+
+- **Private addresses only.** Every route checks the peer address arra stamps from the socket (never a header a client sends) and answers 403 `hub door is open to tailnet and LAN addresses only` to anything outside loopback, RFC 1918, the tailscale ranges. The check comes first: before the body, the token or the host. A request that never came through the socket has no address and counts as local, as in core.
+- **Node tokens.** Everything but `hub` and `join` needs a live node token (`Authorization: Bearer arra_node_...`): 401 for none or an unknown one, 403 for a revoked or expired node. The hub keeps only hashes.
+- **Closed when it cannot run.** Not installed, switched off in the Studio plugin switch (`hub`), a broken `plugin.json` or `index.ts`, a `host.needs` arra does not have, or a host older than SDK 0.2.0: 404, 500 or 503, never an answer from the door. `tests/failclosed.test.ts` runs each on arra's real app.
+- **Read-only database.** The plugin reads `oracle_documents` through `host.db` (read-only: SQLite refuses a write) and shows only rows whose origin is `hub:<name>`. It writes no core table.
+
+## Notes
+
+- **Same answers as core.** `tests/golden/door.json` is core's own door answering one story (127 rows); `tests/wire.test.ts` plays it on arra's real app with this plugin in place of the door and compares body, status and content type. The deliberate differences are listed in that file, with reasons: a public caller with a bad body gets 403 here and 422 in core (the address is checked first); a snapshot sent as `text/plain`, JSON or a form is refused (arra reads those bodies before the plugin runs); the 422 text is one line instead of TypeBox's long one; the 405 body is the loader's.
+- **What a plugin route does not get from arra:** `etag` and `x-api-version` headers (pinned in `tests/wire.test.ts`).
+- **Indexing a shared note.** `share` commits the note into the hub vault and announces `hub:vault-changed` `{ vault, path, sha, rel, by }`; core listens and indexes it as `hub:<name>` rows (a plugin cannot write a core table). Without a listener the note is in the vault and `GET /vault` serves it, but `search` and `doc` do not see it until `arra sync` runs on the hub. Every refusal is announced as `hub:knock` `{ kind, nodeId, at }` for the Topology counters.
+- **Same prefix as arra-federation.** That plugin owns `status`, `capabilities`, `mesh/nodes` and `mesh/nodes/register`; this one owns `hub join share vault search doc snapshots`. `tests/manifest.test.ts` keeps the two sets disjoint.
+- **Copies of core code** (`hub-net.ts`, `hub-tokens.ts`, `hub-auth.ts`, `hub-vault.ts`, `hub-fts.ts`, `hub-shared.ts`, `hub-state.ts`, `hub-knock.ts`) are held equal to core's by tests while core still has them (`ARRA_CORE=<checkout>`); `hub-tokens.ts` is byte for byte.
+
+## Development
+
+```
+git clone https://github.com/Soul-Brews-Studio/arra-hub && cd arra-hub
+just test       # bun test --isolate tests/  (ARRA_CORE=<arra checkout with node_modules> for the comparison with core)
+just check      # parse every server file, validate plugin.json
+just install    # copy this checkout to ~/.arra/plugins/hub
+```
+
+Files stay at 250 lines or fewer. `PHASE-B.md` lists what core changes when this plugin takes the door over.
