@@ -1,6 +1,6 @@
 # arra-hub
 
-The hub door of arra as a plugin: the nine routes under `/api/federation/` that other nodes call to join a hub, share notes, sync its vault, search it and move vector snapshots. It was `src/routes/hub` in core. The owner side (`/api/arra/*`: invite, nodes, revoke, status, the `arra` CLI, the `oracle_hub` and `oracle_vault` tools) and the Studio Hub page stay in core.
+The hub door of arra as a plugin: the nine routes under `/api/federation/` that other nodes call to join a hub, share notes, sync its vault, search it and move vector snapshots. It was `src/routes/hub` in core. The owner side (`/api/arra/*`: invite, nodes, revoke, status, the `arra` CLI, the `oracle_hub` and `oracle_vault` tools) stays in core. The plugin also carries the Studio Hub page (`/hub`: Status, Topology, Nodes, History, Search, Graph, Ontology, Invite) as a prebuilt React bundle, `hub.page.mjs` and `hub.page.css`, built from `page/`; it still calls core's `/api/arra/*` and `/api/federation/*`.
 
 ## Install
 
@@ -76,3 +76,7 @@ just install    # copy this checkout to ~/.arra/plugins/hub
 Files stay at 250 lines or fewer. `PHASE-B.md` lists what changed in core when this plugin took the door over. `tests/golden/door.json` is core's own door (recorded from core `fe50c17d`, the last core with it); do NOT re-record it from a core without the door.
 
 Versioning: CalVer `yy.m.d-alpha.HMM`, `just calver` to bump.
+
+## The Hub page
+
+`page/` is the Studio page (copied from arra-oracle-v3 `a3dcb19a`, `frontend/src/hub/` and `frontend/src/pages/Hub.tsx`). It runs on the Studio's own React, router and shared UI (`@arra/ui`); the one thing `@arra/ui` does not lend, `apiUrl`, is `host.api` (`page/host-api.ts`). Every Tailwind utility carries the `hub:` prefix so the sheet cannot restyle the Studio. After a change to `page/` run `just build-page` (needs `ARRA_DIR`, an arra checkout with `node_modules`) and commit both built files: an install runs no build.

@@ -6,6 +6,17 @@
   "description": "The hub door: the /api/federation/* routes other arra nodes call to join a hub, share notes, sync its vault, search it and move vector snapshots. Private addresses (tailnet, LAN) and node tokens only.",
   "entry": "./index.ts",
   "tier": "standard",
+  "pages": [{ "path": "/hub", "bundle": "hub.page.mjs", "css": "hub.page.css" }],
+  "menu": [
+    { "section": "hub", "label": "Status", "path": "/hub", "order": 10 },
+    { "section": "hub", "label": "Topology", "path": "/hub?tab=topology", "order": 20 },
+    { "section": "hub", "label": "Nodes", "path": "/hub?tab=nodes", "order": 30 },
+    { "section": "hub", "label": "History", "path": "/hub?tab=history", "order": 40 },
+    { "section": "hub", "label": "Search", "path": "/hub?tab=search", "order": 50 },
+    { "section": "hub", "label": "Graph", "path": "/hub?tab=graph", "order": 60 },
+    { "section": "hub", "label": "Ontology", "path": "/hub?tab=ontology", "order": 70 },
+    { "section": "hub", "label": "Invite", "path": "/hub?tab=invite", "order": 80 }
+  ],
   "apiRoutes": [
     { "path": "/api/federation/hub", "methods": ["GET"], "handler": "hubInfo" },
     { "path": "/api/federation/join", "methods": ["POST"], "handler": "join" },
