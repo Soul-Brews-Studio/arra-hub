@@ -27,9 +27,9 @@ describe('plugin.json against index.ts', () => {
   test('only the upload has a timeout, 120000 ms (the others keep the loader\'s 5 s)', () => {
     expect(manifest.apiRoutes.filter((r: any) => 'timeoutMs' in r).map((r: any) => [r.methods[0], r.path, r.timeoutMs])).toEqual([['PUT', '/api/federation/snapshots/:file', 120000]]);
   });
-  test('it is the door and nothing else: no MCP tool, page, menu, CLI command, proxy or server', () => {
+  test('it is the door and the Hub page and nothing else: no MCP tool, CLI command, proxy or server (the page is tests/page.test.ts)', () => {
     expect(manifest).toMatchObject({ name: 'hub', tier: 'standard', entry: './index.ts', sdk: '^0.2.3' });
-    for (const k of ['mcpTools', 'pages', 'ui', 'menu', 'cliSubcommands', 'proxy', 'server', 'lifecycle', 'depends']) expect(manifest[k]).toBeUndefined();
+    for (const k of ['mcpTools', 'ui', 'cliSubcommands', 'proxy', 'server', 'lifecycle', 'depends']) expect(manifest[k]).toBeUndefined();
   });
   test('the host block asks for db and events and for no write: the door reads core\'s tables, never writes them', () => {
     expect(manifest.host).toEqual({ needs: ['db', 'events'] });
